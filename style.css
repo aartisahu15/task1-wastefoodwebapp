@@ -1,0 +1,35 @@
+/* General page styling */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    text-align: center;
+}
+
+/* Header section */
+header {
+    background-color: #2e8b57;
+    color: white;
+    padding: 30px 20px;
+}
+
+/* Main section */
+.main-section {
+    margin-top: 40px;
+}
+
+/* Button styling */
+button {
+    padding: 10px 20px;
+    font-size: 18px;
+    border: none;
+    background-color: #2e8b57;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #256c46;
+}
